@@ -44,6 +44,16 @@ in
         Clicking = true;
         Dragging = true;
       };
+
+      CustomUserPreferences = {
+        # Spotlight "related content" (rule Custom.relatedContents): sends typed queries to *.smoot.apple.com.
+        # ponytail: replaces the whole rule list; that is the only rule on macOS 27, append others if Apple adds more
+        "com.apple.Spotlight".EnabledPreferenceRules = [ ];
+        "com.apple.AdLib" = {
+          allowIdentifierForAdvertising = false;
+          allowApplePersonalizedAdvertising = false;
+        };
+      };
     };
   };
 }

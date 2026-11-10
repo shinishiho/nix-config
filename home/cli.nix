@@ -21,6 +21,7 @@
     # ./config/gh-dash.nix
     ./config/gh.nix
     ./config/git.nix
+    ./config/iamb.nix
     # ./config/marimo.nix     # I'm done, bye
     ./config/mcp.nix
     ./config/opencode.nix

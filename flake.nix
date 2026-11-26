@@ -61,10 +61,7 @@
 
     llm-agents.url = "github:numtide/llm-agents.nix";
 
-    # No `nixpkgs.follows`: no binary cache upstream, so following our nixpkgs
-    # changes rustc on every bump and rebuilds paneru plus all its crates.
-    # Its own pinned nixpkgs only moves when paneru bumps it.
-    paneru.url = "github:karinushka/paneru";
+    paneru.url = "github:karinushka/paneru/v0.5.3";
   };
 
   outputs =

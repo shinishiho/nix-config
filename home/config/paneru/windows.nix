@@ -1,9 +1,6 @@
 _:
 
 {
-  # Floating app rules migrated from aerospace on-window-detected "layout floating".
-  # Paneru window rules can't assign a workspace at spawn (it uses session restore
-  # instead), so only the floating behavior carries over here.
   services.paneru.settings.windows = {
     arknights = {
       title = ".*";
@@ -15,9 +12,9 @@ _:
       bundle_id = "com.gryphline.endfield.ios";
       floating = true;
     };
-    systemsettings = {
+    lilith = {
       title = ".*";
-      bundle_id = "com.apple.systempreferences";
+      bundle_id = "com.Nino.Lilith";
       floating = true;
     };
     securityagent = {

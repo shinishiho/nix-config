@@ -61,7 +61,10 @@
 
     llm-agents.url = "github:numtide/llm-agents.nix";
 
-    paneru.url = "github:karinushka/paneru/v0.5.3";
+    paneru = {
+      url = "github:karinushka/paneru/v0.6.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

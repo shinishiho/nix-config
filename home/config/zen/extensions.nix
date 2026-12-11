@@ -9,17 +9,14 @@
     darkreader
     dearrow
     enhancer-for-youtube
+    ghost-downloader-browser
     iina-open-in-mpv
-    languagetool
     libredirect
     localcdn-fork-of-decentraleyes
     multi-account-containers
     passff
-    qr-code-address-bar
     sponsorblock
     ublock-origin
-    user-agent-string-switcher
-    video-downloadhelper
     vimium-ff
     youtube-recommended-videos
   ];

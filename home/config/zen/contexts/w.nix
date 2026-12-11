@@ -8,7 +8,6 @@ let
   };
 
   space = {
-    id = "f716fc40-d5a3-40b4-96ef-954ace951cd9";
     icon = "🏡";
     container = container.id;
     position = 1000;
@@ -34,17 +33,13 @@ let
 
   pins = {
     "GitHub" = {
-      id = "59168d99-1de7-443b-9d50-cd71e67a9fb7";
       container = container.id;
-      workspace = space.id;
       url = "https://github.com/";
       isEssential = true;
       position = 101;
     };
     "Claude" = {
-      id = "9da65306-7170-465e-b44a-4ba097113beb";
       container = container.id;
-      workspace = space.id;
       url = "https://claude.ai/";
       isEssential = true;
       position = 102;
@@ -55,7 +50,8 @@ in
 {
   programs.zen-browser.profiles.default = {
     containers.W = container;
-    spaces.W = space;
-    inherit pins;
+    spaces.W = space // {
+      inherit pins;
+    };
   };
 }
